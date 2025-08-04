@@ -36,6 +36,7 @@ Once installed:
 # Using GitHub Copilot in PyCharm
 def calculate_area_of_rectangle(width: float, height: float) -> float:
     return width * height
+```
 Copilot may automatically suggest the return statement or even generate the entire function after you type the function name.
 
 🛠️ Eclipse Setup (for Java, C++, etc.)
