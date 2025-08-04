@@ -47,10 +47,12 @@ By integrating these features, Copilot enhances your workflow, making debugging,
 
 #### 🟩 Example: Using Explain
 
-```python
+python
+```
 # Assume this is an unfamiliar Python function
 def greet(name):
     return f"Hello, {name}!"
+```
 💬 Copilot Explanation:
 "This function takes a name as input and returns a greeting string using an f-string."
 
