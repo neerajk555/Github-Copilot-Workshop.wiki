@@ -19,7 +19,8 @@ Make sure you have:
 
 ### 1. Recursive Fibonacci Function
 
-```python
+python
+```
 # Write a recursive function to calculate Fibonacci numbers
 def fibonacci(n):
 ```
@@ -38,6 +39,7 @@ python
 ```
 # Return sum of even numbers from a list
 def sum_even(nums):
+```
 💡 Copilot Suggestion
 python
 ```
