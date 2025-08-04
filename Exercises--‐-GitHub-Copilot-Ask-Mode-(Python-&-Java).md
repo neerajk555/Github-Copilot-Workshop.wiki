@@ -1,7 +1,7 @@
 
 # GitHub Copilot Ask Mode - Practice Exercises (Python & Java)
 
-> **Objective**: Practice using [GitHub Copilot's Ask Mode](https://docs.github.com/en/copilot/using-github-copilot/copilot-chat/copilot-chat-in-your-ide#asking-questions-about-code) to generate, understand, and modify code with AI assistance.
+> **Objective**: Practice using [GitHub Copilot's Ask Mode] to generate, understand, and modify code with AI assistance.
 
 ---
 
