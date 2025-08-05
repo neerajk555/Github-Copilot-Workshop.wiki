@@ -3,8 +3,7 @@
 This set of exercises focuses on understanding and applying AI in automating code reviews and generating meaningful commit messages. Each exercise is followed by a detailed solution and explanation.
 
 ---
-
-## Exercise 1: Spot the Issue
+Exercise 1: Spot the Issue
 
 ### Problem
 Given the following code snippet, identify a potential issue that an AI-assisted code review tool might flag:
