@@ -1,5 +1,3 @@
-# 🧠 GitHub Copilot Inline Code Action – Practice Exercises (Python & Java)
-
 Practice 10 real-world exercises to understand how GitHub Copilot provides **inline code suggestions**. These examples work well when you use **descriptive comments** or start typing function signatures.
 
 ---
