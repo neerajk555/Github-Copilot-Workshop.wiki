@@ -1,218 +1,166 @@
-**Languages**: Java & Python  
-**Goal**: Master Smart Actions (Next Edit Suggestions) by practicing real-world refactoring, bug fixing, and code quality improvements with GitHub Copilot.
+Each snippet below is intentionally incomplete, buggy, or improvable. Copy them into a Python file and use Copilot's Next Edit Suggestions to complete or improve the code.
 
 ---
 
-## 🧠 Exercise 1: Refactor Duplicate Code (Python)
-python
+## 1. Incomplete Function: Add Numbers
+```python
+def add_numbers(a, b):
+    # TODO: return the sum of a and b
 ```
-def greet_user(name):
-    print(f"Hello {name}")
-    print("Welcome to the system")
 
-def welcome_guest(name):
-    print(f"Hello {name}")
-    print("Welcome to the system")
-```
-🎯 Goal: Let Copilot suggest removing the duplicated logic.
+---
 
-✅ Expected Refactor:
-
-python
-```
-def print_welcome_message(name):
-    print(f"Hello {name}")
-    print("Welcome to the system")
-
-def greet_user(name):
-    print_welcome_message(name)
-
-def welcome_guest(name):
-    print_welcome_message(name)
-```
-💡 Exercise 2: Bug Fix Suggestion (Java)
-java
-```
-public class Calculator {
-    public int divide(int a, int b) {
-        return a / b;
-    }
-}
-```
-🎯 Goal: Trigger smart action to handle division by zero.
-
-✅ Expected Fix:
-
-java
-```
-public class Calculator {
-    public int divide(int a, int b) {
-        if (b == 0) {
-            throw new IllegalArgumentException("Cannot divide by zero");
-        }
-        return a / b;
-    }
-}
-```
-🔄 Exercise 3: Loop to Stream Refactor (Java)
-java
-```
-List<String> names = Arrays.asList("Alice", "Bob", "Charlie");
-List<String> upper = new ArrayList<>();
-for (String name : names) {
-    upper.add(name.toUpperCase());
-}
-```
-🎯 Goal: Use Copilot to suggest Java Stream API.
-
-✅ Expected Refactor:
-
-java
-```
-List<String> upper = names.stream()
-                          .map(String::toUpperCase)
-                          .collect(Collectors.toList());
-```
-🚨 Exercise 4: Dead Code Detection (Python)
-python
-```
-def main():
-    return
-    print("This will never be printed")
-```
-🎯 Goal: Let Copilot suggest removing unreachable code.
-
-✅ Expected Fix:
-
-python
-```
-def main():
-    return
-```
-🛠️ Exercise 5: Refactor to Use List Comprehension (Python)
-python
-```
-squares = []
+## 2. Buggy Loop: Print Even Numbers
+```python
 for i in range(10):
-    squares.append(i * i)
+    if i % 2 == 1:
+        print(i)
+# Should print even numbers, not odd
 ```
-🎯 Goal: Copilot should suggest Pythonic list comprehension.
 
-✅ Expected Refactor:
+---
 
-python
+## 3. Improvable String Reversal
+```python
+def reverse_string(s):
+    reversed_s = ""
+    for char in s:
+        reversed_s = char + reversed_s
+    # TODO: return reversed_s
 ```
-squares = [i * i for i in range(10)]
-```
-🔁 Exercise 6: Simplify If-Else Statement (Java)
-java
-```
-public String getStatus(int code) {
-    if (code == 200) {
-        return "OK";
-    } else {
-        return "Error";
-    }
-}
-```
-🎯 Goal: Use Copilot to suggest a ternary operator.
 
-✅ Expected Refactor:
+---
 
-java
+## 4. Missing Error Handling: Division
+```python
+def divide(a, b):
+    return a / b
+# Add error handling for division by zero
 ```
-public String getStatus(int code) {
-    return code == 200 ? "OK" : "Error";
-}
-```
-🔍 Exercise 7: Improve Variable Naming (Python)
-python
-```
-def calc(a, b):
-    return a * b
-```
-🎯 Goal: Let Copilot suggest more meaningful variable names.
 
-✅ Expected Rename:
+---
 
-python
+## 5. Unfinished List Filtering
+```python
+def filter_positive(numbers):
+    # TODO: return only positive numbers from the list
 ```
-def calculate_area(width, height):
-    return width * height
-```
-⚠️ Exercise 8: Null Safety Suggestion (Java)
-java
-```
-public void printLength(String text) {
-    System.out.println(text.length());
-}
-```
-🎯 Goal: Use Copilot to prevent NullPointerException.
 
-✅ Expected Fix:
+---
 
-java
+## 6. Buggy Dictionary Access
+```python
+person = {"name": "Alice", "age": 30}
+print(person["gender"])
+# KeyError: 'gender'
 ```
-public void printLength(String text) {
-    if (text != null) {
-        System.out.println(text.length());
-    } else {
-        System.out.println("Text is null");
-    }
-}
+
+---
+
+## 7. Improvable FizzBuzz
+```python
+for i in range(1, 16):
+    # TODO: print "Fizz" for multiples of 3, "Buzz" for multiples of 5, "FizzBuzz" for both, else print i
 ```
-🧪 Exercise 9: Suggest Unit Test (Python)
-python
+
+---
+
+## 8. Incomplete Class Definition
+```python
+class Dog:
+    def __init__(self, name):
+        self.name = name
+    # TODO: add a bark method
 ```
-def is_even(n):
-    return n % 2 == 0
+
+---
+
+## 9. Buggy Factorial Function
+```python
+def factorial(n):
+    if n == 0:
+        return 0
+    else:
+        return n * factorial(n-1)
+# Should return 1 for n == 0
 ```
-🎯 Goal: Let Copilot generate a unit test.
 
-✅ Expected Test:
+---
 
-python
+## 10. Unfinished File Reading
+```python
+def read_file(filename):
+    # TODO: open the file and return its contents
 ```
-import unittest
 
-class TestMath(unittest.TestCase):
-    def test_is_even(self):
-        self.assertTrue(is_even(2))
-        self.assertFalse(is_even(3))
+---
 
-if __name__ == "__main__":
-    unittest.main()
+## 11. Incomplete Recursive Binary Search
+```python
+def binary_search(arr, target, left, right):
+    # TODO: implement recursive binary search
+    pass
 ```
-🔄 Exercise 10: Remove Redundant Else After Return (Java)
-java
+
+---
+
+## 12. Buggy Class Inheritance
+```python
+class Animal:
+    def speak(self):
+        print("Animal sound")
+
+class Cat(Animal):
+    def speak(self):
+        print("Meow")
+
+a = Animal()
+c = Cat()
+a.speak()
+c.speak()
+# Try to add a method to Cat that calls the parent speak method as well
 ```
-public boolean isPositive(int n) {
-    if (n > 0) {
-        return true;
-    } else {
-        return false;
-    }
-}
+
+---
+
+## 13. Improvable Decorator for Timing
+```python
+import time
+
+def timer(func):
+    def wrapper(*args, **kwargs):
+        start = time.time()
+        result = func(*args, **kwargs)
+        end = time.time()
+        print("Time taken:", end - start)
+        # TODO: return result
+    return wrapper
 ```
-🎯 Goal: Copilot should simplify boolean return logic.
 
-✅ Expected Refactor:
+---
 
-java
+## 14. Unfinished Data Validation with Regex
+```python
+import re
+
+def is_valid_email(email):
+    # TODO: use regex to validate email format
+    pass
 ```
-public boolean isPositive(int n) {
-    return n > 0;
-}
+
+---
+
+## 15. Buggy Multithreading Example
+```python
+import threading
+
+def print_numbers():
+    for i in range(5):
+        print(i)
+
+t1 = threading.Thread(target=print_numbers)
+t2 = threading.Thread(target=print_numbers)
+t1.start()
+t2.start()
+# Try to ensure both threads finish before the program exits
 ```
-✅ Tips to Practice Smart Actions
-Use VS Code + GitHub Copilot or GitHub Copilot Chat.
-
-**Use "Copilot: Show Next Edit Suggestions" via Command Palette or right-click.**
-
-Focus on:
-
-* Removing duplication
-* Improving readability
-* Ensuring null safety
-* Writing cleaner, more idiomatic code
-
